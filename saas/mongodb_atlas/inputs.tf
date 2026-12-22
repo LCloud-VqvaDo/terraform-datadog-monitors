@@ -233,12 +233,12 @@ variable "mongodb_high_disk_usage_timeframe" {
 
 variable "mongodb_high_disk_usage_critical" {
   description = "Critical threshold for MongoDB high disk usage"
-  default     = 80
+  default     = 90
 }
 
 variable "mongodb_high_disk_usage_warning" {
   description = "Warning threshold for MongoDB high disk usage"
-  default     = 70
+  default     = 80
 }
 
 variable "mongodb_high_disk_usage_extra_tags" {
